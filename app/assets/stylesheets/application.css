@@ -796,3 +796,9 @@ p {
   .signal-bars i:nth-child(4) { height: 28px !important; }
   .signal-bars i:nth-child(5) { height: 13px !important; }
 }
+
+.focus-label {
+  margin: 0 0 18px;
+  color: var(--yellow);
+  font-weight: 800;
+}
